@@ -1,0 +1,61 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.pytest_cache/
+.ipynb_checkpoints/
+.cache/
+
+# Virtual environments
+env/
+.venv/
+venv/
+
+# Large or private inputs and raw outputs (see README)
+data/raw/
+results/raw/
+
+# Run and cluster logs: they belong in logs/, never at the root.
+# logs/ itself is kept: Slurm fails if the folder does not exist.
+logs/*
+!logs/.gitkeep
+slurm-*.out
+/*.out
+/*.err
+
+# Clone of the Overleaf project, a separate repository
+overleaf/
+
+# LaTeX build files
+*.aux
+*.bbl
+*.bcf
+*.blg
+*.fdb_latexmk
+*.fls
+*.log
+*.out
+*.run.xml
+*.synctex.gz
+*.toc
+*.lof
+*.lot
+*.nav
+*.snm
+*.vrb
+*.acn
+*.acr
+*.alg
+*.glg
+*.glo
+*.gls
+*.glsdefs
+*.ist
+doc/main.pdf
+
+# Editors and systems
+*.swp
+*~
+.DS_Store
