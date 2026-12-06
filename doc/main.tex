@@ -1,0 +1,43 @@
+\documentclass[11pt, letterpaper]{article}
+\input{preamble.tex}
+
+\title{PROJECT TITLE}
+\author{Gabriel Fortin-Leblanc}
+\date{\today}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+TODO: abstract.
+\end{abstract}
+
+\section{Introduction}
+\label{sec:introduction}
+
+TODO: the question, why it matters, and the contribution. Cite with \textcite{fortin-leblanc_template_2026} or \parencite{fortin-leblanc_template_2026}, and use acronyms through the glossary, as in \gls{mle}.
+
+\section{Problem}
+\label{sec:problem}
+
+TODO: the setting and the notation. For example, the risk of a decision $z$ is
+\begin{equation}
+	R(z) = \E\left[\ell(z, Y)\right],
+	\label{eq:risk}
+\end{equation}
+estimated by its sample mean in Equation~\eqref{eq:risk}.
+
+\section{Experiments}
+\label{sec:experiments}
+
+TODO: every figure and table here comes from a script in \texttt{scripts/}, which writes figures to \texttt{figures/} and tables to \texttt{doc/tab\_*.tex}.
+
+\section{Conclusion}
+\label{sec:conclusion}
+
+TODO.
+
+\printbibliography
+\printglossary[type=\acronymtype]
+
+\end{document}
